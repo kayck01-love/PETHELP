@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+// Dark Neon Variables
+$bg-color: #0a0a0f;
+$bg-card: rgba(20, 20, 28, 0.7);
+$text-main: #ffffff;
+$text-muted: #a0aabf;
+$font-family: 'Nunito', sans-serif;
+
+:host {
+  display: block;
+  font-family: $font-family;
+  background-color: $bg-color;
+  min-height: 100vh;
+  color: $text-main;
+  // background pattern for extra tech/neon feel
+  background-image: 
+    radial-gradient(circle at 15% 50%, rgba(255, 255, 255, 0.02), transparent 25%),
+    radial-gradient(circle at 85% 30%, rgba(255, 255, 255, 0.02), transparent 25%);
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+  
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+    
+    .paw-icon {
+      width: 48px;
+      height: 48px;
+      color: #00F0FF;
+      // Neon glow for the icon
+      filter: drop-shadow(0 0 10px rgba(0, 240, 255, 0.6))
+              drop-shadow(0 0 20px rgba(0, 240, 255, 0.4));
+    }
+    
+    h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      margin: 0;
+      color: #ffffff;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+    }
+  }
+
+  .subtitle {
+    font-size: 1.25rem;
+    color: $text-muted;
+    margin: 0;
+    font-weight: 600;
+  }
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background: $bg-card;
+  border-radius: 24px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+
+  // Default glowing border effect
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: 24px;
+    padding: 2px;
+    background: linear-gradient(135deg, rgba(255,255,255,0.1), transparent 50%, rgba(255,255,255,0.05));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+    transition: all 0.4s ease;
+  }
+
+  &:hover {
+    transform: translateY(-8px);
+    background: rgba(30, 30, 42, 0.8);
+    // Neon hover effect on the entire card border and shadow
+    box-shadow: 0 0 25px color-mix(in srgb, var(--card-color) 40%, transparent),
+                inset 0 0 15px color-mix(in srgb, var(--card-color) 10%, transparent);
+    
+    &::before {
+      background: var(--card-color);
+    }
+    
+    .icon-wrapper {
+      transform: scale(1.15);
+      background-color: color-mix(in srgb, var(--card-color) 20%, transparent);
+      box-shadow: 0 0 20px color-mix(in srgb, var(--card-color) 60%, transparent);
+      
+      svg {
+        filter: drop-shadow(0 0 8px var(--card-color));
+      }
+    }
+  }
+
+  .icon-wrapper {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%; // Circular icon wrapper looks more modern in neon design
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    background-color: color-mix(in srgb, var(--card-color) 10%, rgba(255,255,255,0.05));
+    color: var(--card-color);
+    border: 1px solid color-mix(in srgb, var(--card-color) 30%, transparent);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+    svg {
+      width: 36px;
+      height: 36px;
+      stroke-width: 2.5;
+      transition: all 0.4s ease;
+    }
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin: 0 0 1rem 0;
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  }
+
+  p {
+    font-size: 1rem;
+    color: $text-muted;
+    line-height: 1.6;
+    margin: 0;
+    font-weight: 600;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    padding: 2rem 1rem;
+  }
+  
+  .header {
+    margin-bottom: 3rem;
+    
+    .logo {
+      h1 {
+        font-size: 2.25rem;
+      }
+      .paw-icon {
+        width: 36px;
+        height: 36px;
+      }
+    }
+    
+    .subtitle {
+      font-size: 1.1rem;
+    }
+  }
+  
+  .card {
+    padding: 2rem 1.5rem;
+  }
+}
