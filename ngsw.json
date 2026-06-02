@@ -1,0 +1,79 @@
+{
+  "configVersion": 1,
+  "timestamp": 1780365121871,
+  "index": "/PETHELP/index.csr.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/PETHELP/favicon.ico",
+        "/PETHELP/index.csr.html",
+        "/PETHELP/index.html",
+        "/PETHELP/main-3HWZEXEW.js",
+        "/PETHELP/manifest.webmanifest",
+        "/PETHELP/styles-WMPPZL62.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/PETHELP/icons/icon-128x128.png",
+        "/PETHELP/icons/icon-144x144.png",
+        "/PETHELP/icons/icon-152x152.png",
+        "/PETHELP/icons/icon-192x192.png",
+        "/PETHELP/icons/icon-384x384.png",
+        "/PETHELP/icons/icon-512x512.png",
+        "/PETHELP/icons/icon-72x72.png",
+        "/PETHELP/icons/icon-96x96.png"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/PETHELP/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
+    "/PETHELP/icons/icon-128x128.png": "ebdf2b32732d36c9cbadbacbbd46d9048ebc986c",
+    "/PETHELP/icons/icon-144x144.png": "544e902304408a76aa2510ee2c71d42764271abc",
+    "/PETHELP/icons/icon-152x152.png": "82f8686c98b74244cf2dbb3418a62732288c22e5",
+    "/PETHELP/icons/icon-192x192.png": "266f676e6e85d74274ba0be588dca1ed0df06ae4",
+    "/PETHELP/icons/icon-384x384.png": "3b1c27b62aecb0f6187e415f5f07da52cb37b1c5",
+    "/PETHELP/icons/icon-512x512.png": "edd5d5b5b55011d2f7dc0222e034ca476d64d73a",
+    "/PETHELP/icons/icon-72x72.png": "9a4262a3f0db79b11f7f96d1f2b5f67a87994d90",
+    "/PETHELP/icons/icon-96x96.png": "98d001c03471fe0aa1dbc4de8a9da4474e9614c2",
+    "/PETHELP/index.csr.html": "050624695ca3bb7e1ece7b617ca52a8e268fd9da",
+    "/PETHELP/index.html": "231fea31646b78682ffb95253f65897740d0a670",
+    "/PETHELP/main-3HWZEXEW.js": "ca2c9595c4cee357d174c101f9075ccef7b4d689",
+    "/PETHELP/manifest.webmanifest": "fada88d2e76ec79ea181c9aebfab9649c0fc8cac",
+    "/PETHELP/styles-WMPPZL62.css": "a9cf8733a8080b441ed8c67a499603d4bac071b1"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
